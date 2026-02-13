@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandya Gifta - Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #c690ff;
+            --secondary-color: #fc25aa;
+            --text-color: #bb4ce7;
+            --bg-color: #01a2be;
+            --card-bg: rgb(248, 255, 109);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, var(--bg-color), #2c3e50);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Background Shapes for Aesthetics */
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: 0;
+            animation: float 10s infinite ease-in-out;
+        }
+
+        .shape-1 {
+            top: -10%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: var(--primary-color);
+            opacity: 0.4;
+        }
+
+        .shape-2 {
+            bottom: -10%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: var(--secondary-color);
+            opacity: 0.3;
+            animation-delay: 5s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+
+            50% {
+                transform: translate(30px, -30px);
+            }
+        }
+
+        /* Container */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Top Right Profile Section */
+        header {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .profile-card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .profile-img-placeholder {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: #333;
+            font-size: 1.2rem;
+            border: 2px solid white;
+        }
+
+        .profile-info {
+            text-align: left;
+        }
+
+        .profile-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .profile-desc-short {
+            font-size: 0.8rem;
+            color: rgb(248, 114, 244);
+        }
+
+        /* Main Content - Center */
+        main {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .main-description {
+            max-width: 700px;
+            background: var(--card-bg);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+
+        .main-description h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #b892f1, #81a1f4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .main-description p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: rgba(243, 87, 235, 0.9);
+        }
+
+        /* Bottom Section - Instagram */
+        .social-section {
+            display: flex;
+            justify-content: center;
+            padding-bottom: 40px;
+        }
+
+        .instagram-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(220, 39, 67, 0.4);
+        }
+
+        .instagram-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(220, 39, 67, 0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+            }
+
+            .main-description h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <div class="container">
+        <!-- Top Right Profile -->
+        <header>
+            <div class="profile-card">
+                <div class="profile-img-placeholder">SI</div>
+                <div class="profile-info">
+                    <div class="profile-name">Sandya Gifta U.S.</div>
+                    <div class="profile-desc-short">Siswa SMKN 6 Surakarta | XI RPL</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Center Description -->
+        <main>
+            <div class="main-description">
+                <h1>Selamat Datang</h1>
+                <p>
+                    Halo! Saya Sandya, seorang siswa kelas XI dari jurusan Rekayasa Perangkat Lunak (RPL) di SMKN 6
+                    Surakarta.
+                    Saya memiliki ketertarikan besar dalam dunia teknologi dan pemrograman serta dalam hal design.
+                    Website ini adalah salah satu bentuk kreativitas saya dalam belajar web development.
+                </p>
+                <div class="social-section">
+                    <a href="https://instagram.com" target="_blank" class="instagram-btn">
+                        <span>Follow Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
